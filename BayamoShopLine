@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bayamo ShopLine</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background-color: #1d3557;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+    }
+    main {
+      padding: 2rem 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    h2 {
+      color: #1d3557;
+      margin-bottom: 1rem;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .producto {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .producto img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+    .producto h3 {
+      margin: 0.5rem 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #e63946;
+      color: #fff;
+      padding: 0.7rem 1.2rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #d62839;
+    }
+    footer {
+      background: #1d3557;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #fff;
+      margin: 0 0.5rem;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bayamo ShopLine</h1>
+    <p>Tu tienda digital en Bayamo — Compra fácil, recibe rápido</p>
+  </header>  <main>
+    <section>
+      <h2>Cómo funciona</h2>
+      <ol>
+        <li>Explora nuestro catálogo online</li>
+        <li>Pide por WhatsApp en segundos</li>
+        <li>Recibe en tu casa en Bayamo</li>
+      </ol>
+    </section><section>
+  <h2>Productos destacados</h2>
+  <div class="productos">
+    <div class="producto">
+      <img src="https://via.placeholder.com/250" alt="Producto 1">
+      <h3>Producto 1</h3>
+      <p>$10.00</p>
+      <a href="https://wa.me/5350000000?text=Quiero%20comprar%20Producto%201" class="btn">Pedir por WhatsApp</a>
+    </div>
+    <div class="producto">
+      <img src="https://via.placeholder.com/250" alt="Producto 2">
+      <h3>Producto 2</h3>
+      <p>$15.00</p>
+      <a href="https://wa.me/5350000000?text=Quiero%20comprar%20Producto%202" class="btn">Pedir por WhatsApp</a>
+    </div>
+    <div class="producto">
+      <img src="https://via.placeholder.com/250" alt="Producto 3">
+      <h3>Producto 3</h3>
+      <p>$20.00</p>
+      <a href="https://wa.me/5350000000?text=Quiero%20comprar%20Producto%203" class="btn">Pedir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contáctanos</h2>
+  <p>¿Tienes dudas o quieres hacer un pedido especial? Escríbenos:</p>
+  <a href="https://wa.me/5350000000" class="btn">Hablar por WhatsApp</a>
+</section>
+
+  </main>  <footer>
+    <p>&copy; 2025 Bayamo ShopLine. Todos los derechos reservados.</p>
+    <p>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Telegram</a>
+    </p>
+  </footer>
+</body>
+</html>
